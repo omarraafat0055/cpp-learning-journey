@@ -1,6 +1,6 @@
 # C++ Learning Journey
 
-A practical roadmap for learning C++ through short, focused programs. Each exercise lives in its own file, organized by week and day.
+A practical roadmap for learning C++ through short, focused programs. Each exercise is named after its main concept and opens directly as a C++ source file.
 
 ## Learning Roadmap
 
@@ -19,8 +19,9 @@ A practical roadmap for learning C++ through short, focused programs. Each exerc
 ```text
 cpp-learning-journey/
 ├── Week 01/
-│   ├── Day 01/hello-world.cpp
-│   ├── Day 02/output.cpp
+│   ├── Hello World.cpp
+│   ├── Output.cpp
+│   ├── Variables.cpp
 │   └── ...
 ├── Week 02/
 ├── Week 03/
@@ -32,14 +33,16 @@ cpp-learning-journey/
 └── README.md
 ```
 
-Every populated day contains one exercise. Day folders are numbered in order, with no empty folders or placeholder files. Week 01–06 contain seven exercises each; Week 07 currently contains six.
+Each week contains its C++ files directly. There are no intermediate Day folders: selecting a topic file opens the code immediately. File names describe the main purpose of each program, not incidental concepts that merely appear in it.
+
+Week 01–06 contain seven exercises each; Week 07 currently contains six.
 
 ## Build and Run
 
 Install a C++ compiler such as **g++**, then compile the exercise you want:
 
 ```bash
-g++ -std=c++17 "Week 01/Day 01/hello-world.cpp" -o hello-world
+g++ -std=c++17 "Week 01/Hello World.cpp" -o hello-world
 ```
 
 Run on Linux or macOS:
@@ -51,21 +54,21 @@ Run on Linux or macOS:
 Run on Windows PowerShell:
 
 ```powershell
-.\\hello-world.exe
+.\hello-world.exe
 ```
 
 Replace the source path and output name with the exercise you want to run.
 
 ## File Naming
 
-File names are intentionally short and descriptive. They identify the main concept or task without repeating unnecessary phrases such as “using pointers” when the folder and roadmap already provide context.
+Files use short, clear topic names such as `Function Call.cpp`, `Integer Types.cpp`, and `Array Search.cpp`. A file is named after its central topic or task; variables and other supporting concepts do not determine the name unless they are the actual focus.
 
 ## Project Notes
 
 - Each source file is an independent C++ practice program.
-- File renaming and organization do not change the program logic.
-- These are learning exercises; review and test each program while studying.
-- New exercises should be added to the next suitable day based on the code's actual topic.
+- This reorganization changes file paths and names only; program contents remain unchanged.
+- Review and test each program while studying.
+- New exercises should be added to the most relevant week and named after their main topic.
 
 ---
 

@@ -1,41 +1,24 @@
 # C++ Learning Journey
 
-A structured, hands-on C++ roadmap. Every week contains **7 days**. Each day has its own folder, and every exercise is stored in a separate `.cpp` file.
+A practical C++ learning repository organized by topic and learning progression. Every Day folder contains an actual C++ exercise. Weeks contain up to seven days; the final week stops when the available exercises end. No empty day folders or placeholder files are created.
 
-## Learning Roadmap
+## Roadmap
 
-| Week | Main topic | Day 01–07 |
-|---|---|---|
-| [Week 01](Week%2001) | C++ Fundamentals | Setup & first program · Output · Variables · Data types · Input · Operators · Review |
-| [Week 02](Week%2002) | Conditional Statements | Basic if · Comparisons · Logical operators · Multiple conditions · if/else · Problem solving · Review |
-| [Week 03](Week%2003) | Loops | while · do-while · for · Nested loops · break/continue · Counters & accumulators · Review |
-| [Week 04](Week%2004) | Functions | Introduction · Parameters · Return values · Overloading · Scope · Recursion · Review |
-| [Week 05](Week%2005) | Arrays | 1D arrays · Traversal · Sum & average · Min/max · Searching · 2D arrays · Review |
-| [Week 06](Week%2006) | Strings | string basics · Input with getline · String operations · Character access · Iteration · Validation · Review |
-| [Week 07](Week%2007) | Pointers | Addresses · Pointer basics · Dereferencing · Pointer arithmetic · Pointers & arrays · Pointer parameters · Review |
-| [Week 08](Week%2008) | References & Memory | References · Pass by reference · const references · nullptr · Dynamic memory concepts · Memory safety · Review |
-| [Week 09](Week%2009) | User-Defined Types & Files | struct · Nested structs · enum · Type aliases · File output · File input · Review |
-| [Week 10](Week%2010) | Object-Oriented Programming | Classes & objects · Access control · Constructors · Destructors · Encapsulation · Methods · Review |
+| Week | Focus | Days |
+|---|---|---:|
+| [Week 01](Week%2001) | Getting Started, Output & Variables | 7 |
+| [Week 02](Week%2002) | Data Types, Precision & Type Conversion | 7 |
+| [Week 03](Week%2003) | Operators & Basic Calculations | 7 |
+| [Week 04](Week%2004) | Conditional Statements | 7 |
+| [Week 05](Week%2005) | Conditional Logic & Decision Problems | 7 |
+| [Week 06](Week%2006) | Applied Conditional Problem Solving | 7 |
+| [Week 07](Week%2007) | Loops, Functions & Variable Scope | 7 |
+| [Week 08](Week%2008) | Switch Statements, Arrays & Pointer Basics | 7 |
+| [Week 09](Week%2009) | Pointer and Array Practice | 5 |
 
-## Repository Structure
+## Structure
 
-```text
-.
-├── Week 01/
-│   ├── Day 01/
-│   ├── Day 02/
-│   ├── ...
-│   └── Day 07/
-├── Week 02/
-│   └── Day 01/ ... Day 07/
-├── ...
-├── Week 10/
-│   └── Day 01/ ... Day 07/
-├── .gitignore
-└── README.md
-```
-
-Each day folder is created in advance. A `.gitkeep` file marks days that do not have exercises yet; it will be replaced naturally as exercises are added. Existing C++ programs are preserved and placed according to their topics.
+Each exercise has its own descriptive `.cpp` filename inside its corresponding `Week XX/Day XX` folder. Every program's original C++ source is preserved. Exact duplicate copies are consolidated so only one copy remains.
 
 ## Compile and Run
 
@@ -48,4 +31,4 @@ g++ -std=c++17 path/to/file.cpp -o program
 
 ---
 
-**Goal:** Build a strong C++ foundation through a consistent 7-day weekly schedule and practical exercises.
+**Goal:** Build a strong C++ foundation through organized, hands-on exercises.

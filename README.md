@@ -1,44 +1,55 @@
 # C++ Learning Journey
 
-A structured, hands-on repository documenting my progress in learning C++.
+A structured collection of practical C++ exercises, organized by topic and learning progression.
 
-## Learning Roadmap
+## Roadmap
 
-### Week 01 — C++ Fundamentals
-
-| Day | Topic | Practice |
+### Week 01 — Getting Started
+| Day | Topic | Exercise |
 | --- | --- | --- |
-| Day 01 | Getting Started | Hello World |
-| Day 02 | Loops | While loop and summation |
-| Day 03 | Conditional Statements | Basic `if` statement |
-| Day 04 | Conditions and Comparisons | Grade validation |
-| Day 05 | Logical Operators | OR conditions and multiple conditions |
-| Day 06 | Else-If Statements | Grade classification |
-| Day 07 | Problem Solving | Finding the largest of three numbers |
+| Day 01 | First C++ Program | Hello World |
 
-More weeks and exercises will be added as the learning journey continues.
+### Week 02 — Conditional Statements
+| Day | Topic | Exercises |
+| --- | --- | --- |
+| Day 01 | Basic `if` Statement | If statement |
+| Day 02 | Conditions and Comparisons | Grade check |
+| Day 03 | Logical Operators | Logical OR |
+| Day 04 | Multiple Conditions | Age, points, and rank checks |
+| Day 05 | `if / else if / else` | Grade classification |
+| Day 06 | Conditional Problem Solving | Find the largest of three numbers |
+
+### Week 03 — Loops
+| Day | Topic | Exercise |
+| --- | --- | --- |
+| Day 01 | `while` Loop | Sum exercise |
+
+New weeks and exercises will be added as the learning journey progresses.
 
 ## Repository Structure
 
 ```text
 .
 ├── Week 01
+│   └── Day 01
+├── Week 02
 │   ├── Day 01
 │   ├── Day 02
 │   ├── Day 03
 │   ├── Day 04
 │   ├── Day 05
-│   ├── Day 06
-│   └── Day 07
+│   └── Day 06
+├── Week 03
+│   └── Day 01
 ├── .gitignore
 └── README.md
 ```
 
-Each exercise is kept as an independent C++ source file so it can be compiled and tested separately.
+Each exercise is kept in its own `.cpp` file and can be compiled independently.
 
 ## Compile and Run
 
-With a C++ compiler such as g++:
+Using g++:
 
 ```bash
 g++ -std=c++17 path/to/file.cpp -o program
@@ -47,4 +58,4 @@ g++ -std=c++17 path/to/file.cpp -o program
 
 ---
 
-**Goal:** Learn C++ step by step, practice consistently, and keep every exercise organized.
+**Goal:** Build a strong C++ foundation through consistent practice and well-organized exercises.
